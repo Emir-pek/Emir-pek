@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HÜRSAT EO in 3D</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="An interactive 3D model of the HÜRSAT EO satellite, made by Emir Efe Pekcan from the public poster image.">
+<meta name="theme-color" content="#0b1734">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Archivo;src:url(fonts/archivo-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;background:#0b1734;color:#f3f7ff;font:16px/1.5 Archivo,system-ui,sans-serif}
+#c{position:fixed;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.2s;cursor:grab;touch-action:none}
+#c:active{cursor:grabbing}.on #c{opacity:1}
+header{position:fixed;top:0;left:0;padding:max(24px,env(safe-area-inset-top)) max(28px,env(safe-area-inset-left));pointer-events:none;max-width:420px}
+h1{margin:0;font-size:clamp(32px,5vw,52px);line-height:1.02;font-weight:700;font-stretch:112%}
+header p{margin:10px 0 0;color:#c6d4ee}
+#load{position:fixed;inset:0;display:grid;place-items:center;color:#c6d4ee;pointer-events:none;padding:24px;text-align:center}.on #load{display:none}
+button,.link{font:600 16px/1 Archivo,system-ui,sans-serif;color:#0b1734;background:#f3f7ff;border:0;border-radius:10px;padding:0 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button:hover,.link:hover{background:#ffd9b0}
+:focus-visible{outline:3px solid #ffb877;outline-offset:3px}
+.quiet{background:#0b1734cc;color:#f3f7ff}.quiet:hover{background:#1b3568}
+nav{position:fixed;left:max(28px,env(safe-area-inset-left));right:28px;bottom:max(24px,env(safe-area-inset-bottom));display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.mark{position:fixed;left:0;top:0;margin:-22px 0 0 -10px;padding:0 6px 0 0;background:none;color:#fff;font-size:15px;gap:9px;text-shadow:0 1px 6px #0b1734,0 0 2px #0b1734;transition:opacity .25s;opacity:0}
+.on .mark{opacity:1}.on .mark.off{opacity:0;pointer-events:none}.mark:hover{background:none;color:#ffd9b0}
+.mark i{width:20px;height:20px;border-radius:50%;border:2px solid #fff;background:radial-gradient(circle,#fff 0 3px,#0b173480 3.5px)}
+.mark[aria-pressed=true] i,.mark:hover i{border-color:#ffb877;background:radial-gradient(circle,#ffb877 0 5px,#0b1734a0 5.5px)}
+#info{position:fixed;right:28px;top:28px;width:min(340px,calc(100vw - 32px));background:#0b1734e6;border-radius:16px;padding:20px 22px}
+#info[hidden]{display:none}#info h2{margin:0 44px 6px 0;font-size:22px;line-height:1.2;font-weight:700}#info p{margin:0;color:#d5e0f4}
+#close{position:absolute;right:8px;top:8px;width:44px;padding:0;justify-content:center;background:none;color:#f3f7ff;font-size:22px}
+@media(max-width:640px){header{padding:20px 16px}nav{left:16px;right:16px;bottom:max(16px,env(safe-area-inset-bottom))}#info{right:16px;left:16px;width:auto;top:auto;bottom:calc(84px + env(safe-area-inset-bottom))}.mark{font-size:14px}button,.link{padding:0 14px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="3D model of the HÜRSAT EO satellite above Anatolia. Drag to rotate, scroll to zoom."></canvas>
+<div id="load" role="status">Loading the satellite…</div>
+<header><h1>HÜRSAT EO</h1><p>Drag to rotate, scroll or pinch to zoom. An artistic model built from the public poster image, not engineering data.</p></header>
+<div id="marks"></div>
+<section id="info" aria-live="polite" hidden><button id="close" aria-label="Close">×</button><h2></h2><p></p></section>
+<nav><button id="deploy">Stow the arrays</button><button id="reset" class="quiet">Reset view</button><a class="link quiet" href="https://github.com/Emir-pek">Back to GitHub</a></nav>
+<script type="module" src="hursat.js"></script>
+</body>
+</html>

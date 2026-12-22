@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t">
+<title id="t">Video player with a search bar, side bar and live chat</title>
+<style>
+.b{transform-origin:94px 0;animation:bar 8s linear infinite}@keyframes bar{to{transform:scaleX(2.2)}}
+.d{animation:dot 8s linear infinite}@keyframes dot{to{transform:translateX(110.4px)}}
+.c{animation:chat 8s ease-in-out infinite}@keyframes chat{4%{opacity:0;transform:translateY(8px)}10%{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.b,.d,.c{animation:none}}
+</style>
+<rect width="480" height="300" rx="16" fill="#c93a2b"/>
+<rect x="36" y="34" width="408" height="232" rx="12" fill="#fff4f1"/>
+<rect x="142" y="48" width="196" height="20" rx="10" fill="#f3cdc6"/><circle cx="325" cy="58" r="5" fill="none" stroke="#7a1f15" stroke-width="2.5"/><path d="M329 62l4 4" stroke="#7a1f15" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="58" cy="58" r="9" fill="#c93a2b"/><circle cx="422" cy="58" r="9" fill="#7a1f15"/>
+<g fill="#f3cdc6"><rect x="50" y="86" width="16" height="16" rx="4"/><rect x="50" y="114" width="16" height="16" rx="4"/><rect x="50" y="142" width="16" height="16" rx="4"/><rect x="50" y="170" width="16" height="16" rx="4"/></g>
+<rect x="82" y="84" width="238" height="136" rx="8" fill="#3b1410"/>
+<path d="M184 124V176L230 150Z" fill="#fff4f1" stroke="#fff4f1" stroke-width="8" stroke-linejoin="round"/>
+<rect x="94" y="205" width="214" height="5" rx="2.5" fill="#7a4a43"/><rect class="b" x="94" y="205" width="92" height="5" rx="2.5" fill="#ff6b4a"/><circle class="d" cx="186" cy="207.500" r="6" fill="#ff6b4a"/>
+<rect x="82" y="232" width="150" height="10" rx="5" fill="#7a1f15"/>
+<g fill="#f3cdc6"><rect class="c" x="336" y="84" width="76" height="24" rx="9"/><rect class="c" style="animation-delay:.8s" x="336" y="116" width="94" height="24" rx="9"/><rect class="c" style="animation-delay:2.4s" x="336" y="180" width="84" height="24" rx="9"/></g>
+<rect class="c" style="animation-delay:1.6s" x="354" y="148" width="76" height="24" rx="9" fill="#e58d80"/><rect x="336" y="220" width="94" height="22" rx="11" fill="none" stroke="#e58d80" stroke-width="2.500"/>
+</svg>

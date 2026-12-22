@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t">
+<title id="t">Astronaut figure with a highlighted heart and vital sign gauges</title>
+<style>.h{animation:b 1.6s ease-in-out infinite}@keyframes b{50%{opacity:.35}}.p{stroke-dasharray:22 100;stroke-dashoffset:22;animation:run 3.2s linear infinite}@keyframes run{to{stroke-dashoffset:-100}}@media (prefers-reduced-motion:reduce){.h,.p{animation:none}}</style>
+<rect width="480" height="300" rx="16" fill="#17406b"/>
+<g fill="#e9f1fa">
+<rect x="98" y="112" width="104" height="104" rx="26"/>
+<rect x="66" y="122" width="26" height="84" rx="13"/><rect x="208" y="122" width="26" height="84" rx="13"/>
+<rect x="104" y="208" width="40" height="66" rx="14"/><rect x="156" y="208" width="40" height="66" rx="14"/>
+<circle cx="150" cy="70" r="44"/></g>
+<rect x="119" y="48" width="62" height="42" rx="20" fill="#0c2543"/>
+<path d="M130 64q4-8 14-9" stroke="#8fc1f2" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle class="h" cx="166" cy="146" r="17" fill="#ff6b4a"/>
+<path d="M183 146H262" stroke="#ff6b4a" stroke-width="3"/>
+<g fill="none" stroke-width="9" stroke-linecap="round">
+<path d="M282 100a34 34 0 0 1 68 0M372 100a34 34 0 0 1 68 0" stroke="#2d5f94"/>
+<path d="M282 100a34 34 0 0 1 51-29" stroke="#7fd6a4"/><path d="M372 100a34 34 0 0 1 34-34" stroke="#ffc857"/></g>
+<path d="M262 146H288l10-14 10 14 12-36 16 66 13-42 8 12H440" fill="none" stroke="#e9f1fa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="p" pathLength="100" d="M262 146H288l10-14 10 14 12-36 16 66 13-42 8 12H440" fill="none" stroke="#ff6b4a" stroke-width="5" stroke-linejoin="round"/>
+<g fill="#2d5f94"><rect x="272" y="206" width="168" height="12" rx="6"/><rect x="272" y="236" width="168" height="12" rx="6"/></g>
+<rect x="272" y="206" width="124" height="12" rx="6" fill="#7fd6a4"/><rect x="272" y="236" width="82" height="12" rx="6" fill="#ffc857"/>
+</svg>

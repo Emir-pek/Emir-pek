@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t">
+<title id="t">Text message with a suspicious link picked out by a magnifying glass</title>
+<style>.m{animation:scan 6s ease-in-out infinite}@keyframes scan{50%{transform:translateX(-170px)}}@media (prefers-reduced-motion:reduce){.m{animation:none}}</style>
+<rect width="480" height="300" rx="16" fill="#f2b632"/>
+<path d="M76 44H372a22 22 0 0 1 22 22V188a22 22 0 0 1-22 22H140L96 252V210H76a22 22 0 0 1-22-22V66a22 22 0 0 1 22-22Z" fill="#2b2408"/>
+<g fill="#8d7c3b"><rect x="84" y="76" width="226" height="13" rx="6.500"/><rect x="84" y="104" width="270" height="13" rx="6.500"/><rect x="84" y="132" width="150" height="13" rx="6.500"/></g>
+<rect x="84" y="164" width="220" height="14" rx="7" fill="#ff6b4a"/><path d="M84 187H304" stroke="#ff6b4a" stroke-width="3"/>
+<g class="m">
+<path d="M368 220L416 268" stroke="#fff8e3" stroke-width="20" stroke-linecap="round"/>
+<circle cx="324" cy="176" r="58" fill="#fff8e3"/><circle cx="324" cy="176" r="46" fill="#2b2408"/>
+<path d="M324 148V182" stroke="#ff6b4a" stroke-width="12" stroke-linecap="round"/><circle cx="324" cy="203" r="7" fill="#ff6b4a"/>
+</g>
+</svg>
